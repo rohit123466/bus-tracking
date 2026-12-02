@@ -108,5 +108,5 @@ Render, from [render.yaml](render.yaml): see [BusTracking/DEPLOY.md](BusTracking
 - [TICKETING.md](BusTracking/TICKETING.md): seat map and segment ticketing (demo)
 - [VERIFICATION.md](BusTracking/VERIFICATION.md): verification log
 - [INTERVIEW_PREP.md](BusTracking/INTERVIEW_PREP.md): interview questions and answers on the architecture, system design, database and backend, with diagrams
-- [FRONTEND_INTERVIEW_QUESTIONS.md](BusTracking/FRONTEND_INTERVIEW_QUESTIONS.md): 105 frontend interview questions (React, real time, maps, performance, accessibility, security, testing) with answers from this code
+- [FRONTEND_INTERVIEW_QUESTIONS.md](BusTracking/FRONTEND_INTERVIEW_QUESTIONS.md): 129 frontend interview questions (React, real time, maps, performance, accessibility, security, testing) with answers from this code
 - [Frontend README](BusTracking/frontend/README.md)
